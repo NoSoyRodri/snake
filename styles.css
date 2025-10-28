@@ -1,0 +1,126 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+#inicioDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 20%;
+    gap: 30px;
+}
+#title{
+    font-size: 240px;
+    background: url('snake.png') repeat;
+  background-size: cover;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#startButton{
+    font-size:100px;
+    border: none;
+    background-color: white;
+    width: 300px;
+    height: 150px;
+    border-radius: 20px;
+    /* border: 8px solid rgb(219, 12, 12); */
+    background: url('manzanabuttonnobg.png') center center / contain no-repeat;
+}
+#reStartButton{
+    font-size:100px;
+    border: none;
+    background-color: white;
+    width: 300px;
+    height: 150px;
+    border-radius: 20px;
+    /* border: 8px solid rgb(219, 12, 12); */
+    background: url('manzanabuttonnobg.png') center center / contain no-repeat;
+}
+#startButton:hover{
+    transform: scale(1.1);
+}
+#reStartButton:hover{
+    transform: scale(1.1);
+}
+#boardContainer{
+    display: flex;flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+    height: 800px;
+    background: url('bg.png') center center / cover no-repeat;
+    margin-top: 60px;
+    position: relative;
+}
+/* #board, .boardInfo{
+    max-width: 500px;
+} */
+
+#board{
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    width: 800px;
+    height: 800px;
+    z-index: 2;
+    position: relative;
+}
+#start, .boardInfo{
+    font-size: 25px;
+}
+#gameOver{
+    display: none;
+    color: white;
+    width:800px;
+    font-size: 70px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.boardInfo{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+#start{
+    background-color: red;
+    border: none;
+    color: white;
+}
+#scoreBoard{
+    display: inline-flex;
+    font-size: 30px;
+}
+#initialScoreDiv{
+    position: absolute;
+    color: white;
+    top: -25px;
+    left: 0;
+    font-size: 20px;
+}
+.square{
+    aspect-ratio: 1;
+    width: 100%;
+}
+.emptySquare{
+    background: url('pasto.png') center center / cover no-repeat;
+}
+.snakeSquare{
+     background: url('snake.png') center center / cover no-repeat;
+}
+.foodSquare{
+     background: url('food.png') center center / cover no-repeat;
+}
